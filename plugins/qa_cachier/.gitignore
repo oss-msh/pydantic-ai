@@ -1,0 +1,4 @@
+# 런타임 산출물 — 커밋 금지 (개인 캐시 데이터)
+qa_cache.json
+qa_cache.json.corrupt
+*.tmp
